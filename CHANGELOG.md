@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.13](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.12...v0.2.13) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#257](https://github.com/nmeierpolys/mcp-structured-memory/issues/257)) ([d4a7def](https://github.com/nmeierpolys/mcp-structured-memory/commit/d4a7defa40c1ad74113dc3b126266febdd05a81a))
+
 ## [0.2.12](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.11...v0.2.12) (2026-12-01)
 
 
