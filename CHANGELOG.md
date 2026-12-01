@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.12](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.11...v0.2.12) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump the dev-dependencies group with 4 updates ([#255](https://github.com/nmeierpolys/mcp-structured-memory/issues/255)) ([5729d9a](https://github.com/nmeierpolys/mcp-structured-memory/commit/5729d9a4543cbc6a9647ddeae67db5fb7b5772b3))
+
 ## [0.2.11](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.10...v0.2.11) (2026-11-24)
 
 
