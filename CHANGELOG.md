@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.15](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.14...v0.2.15) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump typescript-eslint from 8.73.0 to 8.74.0 ([#260](https://github.com/nmeierpolys/mcp-structured-memory/issues/260)) ([d54fe12](https://github.com/nmeierpolys/mcp-structured-memory/commit/d54fe12fc2fe7323977d221eda9cd035d2288086))
+
 ## [0.2.14](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.13...v0.2.14) (2026-12-04)
 
 
