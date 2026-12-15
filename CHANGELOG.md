@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.16](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.15...v0.2.16) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump vite ([#263](https://github.com/nmeierpolys/mcp-structured-memory/issues/263)) ([629615b](https://github.com/nmeierpolys/mcp-structured-memory/commit/629615bc4d9f73cd49df2ba6955b2083f725bdba))
+
 ## [0.2.15](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.14...v0.2.15) (2026-12-08)
 
 
