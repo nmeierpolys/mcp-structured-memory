@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.17](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.16...v0.2.17) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump the dev-dependencies group across 1 directory with 5 updates ([#265](https://github.com/nmeierpolys/mcp-structured-memory/issues/265)) ([0bc3b03](https://github.com/nmeierpolys/mcp-structured-memory/commit/0bc3b03cc1a161284efb99a5ef434e1bc38469e2))
+* **deps-dev:** bump typescript-eslint from 8.74.0 to 8.75.0 ([#267](https://github.com/nmeierpolys/mcp-structured-memory/issues/267)) ([f7f1fc8](https://github.com/nmeierpolys/mcp-structured-memory/commit/f7f1fc883a49515dc2ba03cea11ff28cd1b73a98))
+* **deps:** bump chokidar ([#266](https://github.com/nmeierpolys/mcp-structured-memory/issues/266)) ([c57482c](https://github.com/nmeierpolys/mcp-structured-memory/commit/c57482c870af2232bc93ff2b4ccf74d70c92a9b5))
+
 ## [0.2.16](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.15...v0.2.16) (2026-12-15)
 
 
