@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.18](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.17...v0.2.18) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump minimatch from 11.0.9 to 11.0.22 ([#269](https://github.com/nmeierpolys/mcp-structured-memory/issues/269)) ([cc54801](https://github.com/nmeierpolys/mcp-structured-memory/commit/cc548011bfcac8ae0a5ac7df39d5c53940eb8e98))
+* **deps-dev:** bump typescript-eslint from 8.75.0 to 8.76.0 ([#271](https://github.com/nmeierpolys/mcp-structured-memory/issues/271)) ([7845806](https://github.com/nmeierpolys/mcp-structured-memory/commit/7845806e65a59b4f9bf2069aeb33c5da48f7a0e5))
+* **deps:** bump @modelcontextprotocol/sdk ([#270](https://github.com/nmeierpolys/mcp-structured-memory/issues/270)) ([19d5f53](https://github.com/nmeierpolys/mcp-structured-memory/commit/19d5f5371af2288f5c6c323d6ff1ac3f1ec37e80))
+
 ## [0.2.17](https://github.com/nmeierpolys/mcp-structured-memory/compare/v0.2.16...v0.2.17) (2026-12-22)
 
 
